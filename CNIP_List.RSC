@@ -6974,7 +6974,6 @@ add address=180.184.24.0/21 list=CNIP_List
 add address=180.184.32.0/19 list=CNIP_List
 add address=180.184.6.0/23 list=CNIP_List
 add address=180.184.64.0/19 list=CNIP_List
-add address=180.184.8.0/23 list=CNIP_List
 add address=180.184.96.0/21 list=CNIP_List
 add address=180.186.38.0/23 list=CNIP_List
 add address=180.186.40.0/22 list=CNIP_List
@@ -9749,7 +9748,7 @@ add address=220.154.0.0/20 list=CNIP_List
 add address=220.154.116.0/23 list=CNIP_List
 add address=220.154.128.0/20 list=CNIP_List
 add address=220.154.147.0/24 list=CNIP_List
-add address=220.154.16.0/21 list=CNIP_List
+add address=220.154.16.0/22 list=CNIP_List
 add address=220.154.64.0/20 list=CNIP_List
 add address=220.154.80.0/22 list=CNIP_List
 add address=220.155.0.0/21 list=CNIP_List
