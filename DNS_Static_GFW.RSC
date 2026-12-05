@@ -3027,6 +3027,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=p
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=pximg.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=python.com.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=qbittorrent.org
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=qgcmz.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=qgirl.com.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=qi-gong.me
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=qianbai.tw
@@ -4033,6 +4034,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=v
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=w-pool.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=w3s.link
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=waffle1999.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=waifulabs.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=wainao.me
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=walletconnect.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=walletconnect.org
@@ -4269,6 +4271,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=x
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=xn--noss43i.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=xn--oiq.cc
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=xn--p8j9a0d9c9a.xn--q9jyb4c
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=xn--tiq30f9x7a5ym3tz.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=xn--u2u927b.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=xn--vuqv2cf7wzyig79c.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=xnpool.com
