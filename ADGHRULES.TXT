@@ -11,7 +11,7 @@
 [/admeld.com/]10.0.0.9
 [/admob-cn.com/]10.0.0.9
 [/admob.com/]10.0.0.9
-[/ads.youtube.commypikpak.com/]10.0.0.9
+[/ads.youtube.com/]10.0.0.9
 [/adsense.com/]10.0.0.9
 [/adsensecustomsearchads.com/]10.0.0.9
 [/adsenseformobileapps.com/]10.0.0.9
@@ -703,7 +703,7 @@
 [/redirector.c.chat.google.com/]10.0.0.9
 [/redirector.c.mail.google.com/]10.0.0.9
 [/redirector.c.pack.google.com/]10.0.0.9
-[/redirector.c.play.google.com/]10.0.0.9
+[/redirector.c.play.google.commypikpak.com/]10.0.0.9
 [/redirector.c.youtubeeducation.com/]10.0.0.9
 [/redirector.gcpcdn.gvt1.com/]10.0.0.9
 [/redirector.gvt1.com/]10.0.0.9
@@ -17682,6 +17682,7 @@
 [/bjxzlou.com/]tls://223.5.5.5 218.2.2.2
 [/bjyah.com/]tls://223.5.5.5 218.2.2.2
 [/bjyald.com/]tls://223.5.5.5 218.2.2.2
+[/bjybzjx.com/]tls://223.5.5.5 218.2.2.2
 [/bjyc.online/]tls://223.5.5.5 218.2.2.2
 [/bjycwa.com/]tls://223.5.5.5 218.2.2.2
 [/bjycxh.com/]tls://223.5.5.5 218.2.2.2
@@ -17950,6 +17951,7 @@
 [/bluetowngroup.com/]tls://223.5.5.5 218.2.2.2
 [/bluetrum.com/]tls://223.5.5.5 218.2.2.2
 [/bluewhaleremote.com/]tls://223.5.5.5 218.2.2.2
+[/blueyeeeee.xyz/]tls://223.5.5.5 218.2.2.2
 [/bluezz.net/]tls://223.5.5.5 218.2.2.2
 [/blurdev.com/]tls://223.5.5.5 218.2.2.2
 [/blw.moe/]tls://223.5.5.5 218.2.2.2
@@ -88793,6 +88795,7 @@
 [/sztalent.org/]tls://223.5.5.5 218.2.2.2
 [/sztanzo.com/]tls://223.5.5.5 218.2.2.2
 [/sztara.com/]tls://223.5.5.5 218.2.2.2
+[/sztbkj.com/]tls://223.5.5.5 218.2.2.2
 [/sztc.com/]tls://223.5.5.5 218.2.2.2
 [/sztcg.com/]tls://223.5.5.5 218.2.2.2
 [/sztd123.com/]tls://223.5.5.5 218.2.2.2

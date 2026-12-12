@@ -552,6 +552,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=b
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=businessinsider.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=businesstoday.com.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=busu.org
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=buygpt.pro
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=buzzorange.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=buzzsprout.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=bvpn.com
@@ -794,6 +795,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=c
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=codeskulptor.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cofacts.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=coffeemanga.to
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cohere.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=coinbase.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=coinbene.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=coinex.com

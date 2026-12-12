@@ -16632,6 +16632,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bjxzlou.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bjyah.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bjyald.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bjybzjx.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bjyc.online
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bjycwa.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bjycxh.com
@@ -16900,6 +16901,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bluetowngroup.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bluetrum.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bluewhaleremote.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=blueyeeeee.xyz
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bluezz.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=blurdev.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=blw.moe
@@ -87743,6 +87745,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=sztalent.org
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=sztanzo.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=sztara.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=sztbkj.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=sztc.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=sztcg.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=sztd123.com
