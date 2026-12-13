@@ -24,7 +24,11 @@
 [/adwordsexpress.com/]10.0.0.9
 [/ai.google.dev/]10.0.0.9
 [/ai.studio/]10.0.0.9
+[/aicode.clients.google.com/]10.0.0.9
+[/aicode.clients6.google.com/]10.0.0.9
+[/alkalicore-pa.clients.google.com/]10.0.0.9
 [/alkalicore-pa.clients6.google.com/]10.0.0.9
+[/alkalimakersuite-pa.clients.google.com/]10.0.0.9
 [/alkalimakersuite-pa.clients6.google.com/]10.0.0.9
 [/alt1-mtalk.google.com/]10.0.0.9
 [/alt2-mtalk.google.com/]10.0.0.9
@@ -43,6 +47,7 @@
 [/angulardart.org/]10.0.0.9
 [/antigravity-pa.googleapis.com/]10.0.0.9
 [/antigravity.googleapis.com/]10.0.0.9
+[/antigravity.static.usercontent.goog/]10.0.0.9
 [/api.ai/]10.0.0.9
 [/apigee.com/]10.0.0.9
 [/app-ads-services.com/]10.0.0.9
@@ -648,7 +653,7 @@
 [/notebooklm.googleapis.com/]10.0.0.9
 [/o.pki.goog/]10.0.0.9
 [/oauthz.com/]10.0.0.9
-[/ocsp.pki.goog/]10.0.0.9
+[/ocsp.pki.googmypikpak.com/]10.0.0.9
 [/on.here/]10.0.0.9
 [/on2.com/]10.0.0.9
 [/onefifteen.net/]10.0.0.9
@@ -703,7 +708,7 @@
 [/redirector.c.chat.google.com/]10.0.0.9
 [/redirector.c.mail.google.com/]10.0.0.9
 [/redirector.c.pack.google.com/]10.0.0.9
-[/redirector.c.play.google.commypikpak.com/]10.0.0.9
+[/redirector.c.play.google.com/]10.0.0.9
 [/redirector.c.youtubeeducation.com/]10.0.0.9
 [/redirector.gcpcdn.gvt1.com/]10.0.0.9
 [/redirector.gvt1.com/]10.0.0.9
@@ -849,6 +854,7 @@
 [/web.app/]10.0.0.9
 [/web.dev/]10.0.0.9
 [/webappfieldguide.com/]10.0.0.9
+[/webchannel-alkalimakersuite-pa.clients.google.com/]10.0.0.9
 [/webchannel-alkalimakersuite-pa.clients6.google.com/]10.0.0.9
 [/webmproject.org/]10.0.0.9
 [/webpkgcache.com/]10.0.0.9
@@ -109409,6 +109415,7 @@
 [/z7xz.com/]tls://223.5.5.5 218.2.2.2
 [/z82a3814j5.com/]tls://223.5.5.5 218.2.2.2
 [/z888.net/]tls://223.5.5.5 218.2.2.2
+[/z8api.com/]tls://223.5.5.5 218.2.2.2
 [/z8cqv59kh3ip.com/]tls://223.5.5.5 218.2.2.2
 [/z8q.cc/]tls://223.5.5.5 218.2.2.2
 [/z99.biz/]tls://223.5.5.5 218.2.2.2

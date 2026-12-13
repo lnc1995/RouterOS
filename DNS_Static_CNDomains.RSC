@@ -108359,6 +108359,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=z7xz.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=z82a3814j5.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=z888.net
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=z8api.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=z8cqv59kh3ip.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=z8q.cc
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=z99.biz

@@ -1000,9 +1000,12 @@ add address=103.200.160.0/19 list=CNIP_List
 add address=103.200.192.0/22 list=CNIP_List
 add address=103.200.220.0/22 list=CNIP_List
 add address=103.200.224.0/19 list=CNIP_List
+add address=103.200.224.0/23 list=CNIP_List
 add address=103.200.224.0/24 list=CNIP_List
 add address=103.200.228.0/24 list=CNIP_List
+add address=103.200.232.0/23 list=CNIP_List
 add address=103.200.232.0/24 list=CNIP_List
+add address=103.200.234.0/24 list=CNIP_List
 add address=103.200.52.0/22 list=CNIP_List
 add address=103.200.64.0/21 list=CNIP_List
 add address=103.201.0.0/20 list=CNIP_List
@@ -1246,6 +1249,7 @@ add address=103.220.128.0/19 list=CNIP_List
 add address=103.220.128.0/20 list=CNIP_List
 add address=103.220.144.0/21 list=CNIP_List
 add address=103.220.152.0/22 list=CNIP_List
+add address=103.220.156.0/23 list=CNIP_List
 add address=103.220.160.0/19 list=CNIP_List
 add address=103.220.160.0/21 list=CNIP_List
 add address=103.220.192.0/21 list=CNIP_List
@@ -2428,6 +2432,7 @@ add address=103.79.192.0/20 list=CNIP_List
 add address=103.79.200.0/22 list=CNIP_List
 add address=103.79.208.0/21 list=CNIP_List
 add address=103.79.228.0/23 list=CNIP_List
+add address=103.79.229.0/24 list=CNIP_List
 add address=103.79.24.0/21 list=CNIP_List
 add address=103.79.24.0/22 list=CNIP_List
 add address=103.79.36.0/22 list=CNIP_List
@@ -3351,6 +3356,7 @@ add address=112.137.48.0/21 list=CNIP_List
 add address=112.192.0.0/14 list=CNIP_List
 add address=112.224.0.0/11 list=CNIP_List
 add address=112.64.0.0/14 list=CNIP_List
+add address=112.73.118.0/24 list=CNIP_List
 add address=112.73.128.0/17 list=CNIP_List
 add address=112.73.64.0/18 list=CNIP_List
 add address=112.73.96.0/19 list=CNIP_List
@@ -5332,6 +5338,7 @@ add address=123.254.96.0/21 list=CNIP_List
 add address=123.4.0.0/14 list=CNIP_List
 add address=123.49.128.0/17 list=CNIP_List
 add address=123.49.192.0/22 list=CNIP_List
+add address=123.49.196.0/24 list=CNIP_List
 add address=123.49.231.0/24 list=CNIP_List
 add address=123.49.232.0/24 list=CNIP_List
 add address=123.49.240.0/24 list=CNIP_List
@@ -6085,8 +6092,6 @@ add address=16.2.142.0/23 list=CNIP_List
 add address=160.187.223.0/24 list=CNIP_List
 add address=160.187.252.0/22 list=CNIP_List
 add address=160.19.208.0/21 list=CNIP_List
-add address=160.19.208.0/23 list=CNIP_List
-add address=160.19.210.0/24 list=CNIP_List
 add address=160.19.216.0/22 list=CNIP_List
 add address=160.19.76.0/23 list=CNIP_List
 add address=160.19.82.0/23 list=CNIP_List
@@ -6814,8 +6819,7 @@ add address=198.208.67.0/24 list=CNIP_List
 add address=198.23.184.0/24 list=CNIP_List
 add address=198.23.195.0/24 list=CNIP_List
 add address=199.182.239.0/24 list=CNIP_List
-add address=199.19.20.0/23 list=CNIP_List
-add address=199.19.22.0/24 list=CNIP_List
+add address=199.19.20.0/22 list=CNIP_List
 add address=199.190.46.0/24 list=CNIP_List
 add address=199.244.144.0/24 list=CNIP_List
 add address=199.65.192.0/21 list=CNIP_List
@@ -7466,7 +7470,6 @@ add address=203.107.6.0/24 list=CNIP_List
 add address=203.107.64.0/18 list=CNIP_List
 add address=203.107.69.0/24 list=CNIP_List
 add address=203.107.70.0/23 list=CNIP_List
-add address=203.107.70.0/24 list=CNIP_List
 add address=203.107.72.0/21 list=CNIP_List
 add address=203.107.8.0/21 list=CNIP_List
 add address=203.107.80.0/20 list=CNIP_List
@@ -9980,10 +9983,8 @@ add address=43.109.2.0/24 list=CNIP_List
 add address=43.109.200.0/23 list=CNIP_List
 add address=43.109.202.0/24 list=CNIP_List
 add address=43.109.206.0/23 list=CNIP_List
-add address=43.109.208.0/22 list=CNIP_List
+add address=43.109.208.0/20 list=CNIP_List
 add address=43.109.21.0/24 list=CNIP_List
-add address=43.109.214.0/23 list=CNIP_List
-add address=43.109.216.0/21 list=CNIP_List
 add address=43.109.22.0/24 list=CNIP_List
 add address=43.109.224.0/22 list=CNIP_List
 add address=43.109.228.0/23 list=CNIP_List

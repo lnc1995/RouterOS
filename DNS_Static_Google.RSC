@@ -28,7 +28,11 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=adwordsexpress.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=ai.google.dev
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=ai.studio
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=aicode.clients.google.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=aicode.clients6.google.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=alkalicore-pa.clients.google.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=alkalicore-pa.clients6.google.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=alkalimakersuite-pa.clients.google.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=alkalimakersuite-pa.clients6.google.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=alt1-mtalk.google.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=alt2-mtalk.google.com
@@ -47,6 +51,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=angulardart.org
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=antigravity-pa.googleapis.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=antigravity.googleapis.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=antigravity.static.usercontent.goog
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=api.ai
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=apigee.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=app-ads-services.com
@@ -652,7 +657,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=notebooklm.googleapis.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=o.pki.goog
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=oauthz.com
-add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=ocsp.pki.goog
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=ocsp.pki.googmypikpak.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=on.here
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=on2.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=onefifteen.net
@@ -707,7 +712,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=redirector.c.chat.google.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=redirector.c.mail.google.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=redirector.c.pack.google.com
-add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=redirector.c.play.google.commypikpak.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=redirector.c.play.google.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=redirector.c.youtubeeducation.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=redirector.gcpcdn.gvt1.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=redirector.gvt1.com
@@ -853,6 +858,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=web.app
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=web.dev
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=webappfieldguide.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=webchannel-alkalimakersuite-pa.clients.google.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=webchannel-alkalimakersuite-pa.clients6.google.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=webmproject.org
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=webpkgcache.com
