@@ -15319,7 +15319,6 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=betaflare.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=betahub.tech
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=betaidc.com
-add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=betaints.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=betamao.me
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=betaquantity.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=betasmart.tech
@@ -89529,6 +89528,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=theantiagingshow.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=thearenacapital.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=theateliercouture.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=theatomdata.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=thebeastshop.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=thebeijinger.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=thebeijingnews.com

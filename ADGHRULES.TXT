@@ -11,7 +11,7 @@
 [/admeld.com/]10.0.0.9
 [/admob-cn.com/]10.0.0.9
 [/admob.com/]10.0.0.9
-[/ads.youtube.com/]10.0.0.9
+[/ads.youtube.commypikpak.com/]10.0.0.9
 [/adsense.com/]10.0.0.9
 [/adsensecustomsearchads.com/]10.0.0.9
 [/adsenseformobileapps.com/]10.0.0.9
@@ -653,7 +653,7 @@
 [/notebooklm.googleapis.com/]10.0.0.9
 [/o.pki.goog/]10.0.0.9
 [/oauthz.com/]10.0.0.9
-[/ocsp.pki.googmypikpak.com/]10.0.0.9
+[/ocsp.pki.goog/]10.0.0.9
 [/on.here/]10.0.0.9
 [/on2.com/]10.0.0.9
 [/onefifteen.net/]10.0.0.9
@@ -16375,7 +16375,6 @@
 [/betaflare.com/]tls://223.5.5.5 218.2.2.2
 [/betahub.tech/]tls://223.5.5.5 218.2.2.2
 [/betaidc.com/]tls://223.5.5.5 218.2.2.2
-[/betaints.com/]tls://223.5.5.5 218.2.2.2
 [/betamao.me/]tls://223.5.5.5 218.2.2.2
 [/betaquantity.com/]tls://223.5.5.5 218.2.2.2
 [/betasmart.tech/]tls://223.5.5.5 218.2.2.2
@@ -90585,6 +90584,7 @@
 [/theantiagingshow.com/]tls://223.5.5.5 218.2.2.2
 [/thearenacapital.com/]tls://223.5.5.5 218.2.2.2
 [/theateliercouture.com/]tls://223.5.5.5 218.2.2.2
+[/theatomdata.com/]tls://223.5.5.5 218.2.2.2
 [/thebeastshop.com/]tls://223.5.5.5 218.2.2.2
 [/thebeijinger.com/]tls://223.5.5.5 218.2.2.2
 [/thebeijingnews.com/]tls://223.5.5.5 218.2.2.2
