@@ -11,7 +11,7 @@
 [/admeld.com/]10.0.0.9
 [/admob-cn.com/]10.0.0.9
 [/admob.com/]10.0.0.9
-[/ads.youtube.commypikpak.com/]10.0.0.9
+[/ads.youtube.com/]10.0.0.9
 [/adsense.com/]10.0.0.9
 [/adsensecustomsearchads.com/]10.0.0.9
 [/adsenseformobileapps.com/]10.0.0.9
@@ -653,7 +653,7 @@
 [/notebooklm.googleapis.com/]10.0.0.9
 [/o.pki.goog/]10.0.0.9
 [/oauthz.com/]10.0.0.9
-[/ocsp.pki.goog/]10.0.0.9
+[/ocsp.pki.googmypikpak.com/]10.0.0.9
 [/on.here/]10.0.0.9
 [/on2.com/]10.0.0.9
 [/onefifteen.net/]10.0.0.9
@@ -2915,7 +2915,6 @@
 [/163.link/]tls://223.5.5.5 218.2.2.2
 [/163.lu/]tls://223.5.5.5 218.2.2.2
 [/163.net/]tls://223.5.5.5 218.2.2.2
-[/163.xn--3bst00m/]tls://223.5.5.5 218.2.2.2
 [/163110.com/]tls://223.5.5.5 218.2.2.2
 [/1633.com/]tls://223.5.5.5 218.2.2.2
 [/1633.store/]tls://223.5.5.5 218.2.2.2
@@ -11157,6 +11156,7 @@
 [/adzhp.cc/]tls://223.5.5.5 218.2.2.2
 [/adzhp.net/]tls://223.5.5.5 218.2.2.2
 [/adzhp.site/]tls://223.5.5.5 218.2.2.2
+[/adzhp.xyz/]tls://223.5.5.5 218.2.2.2
 [/adznb.com/]tls://223.5.5.5 218.2.2.2
 [/adzshd.com/]tls://223.5.5.5 218.2.2.2
 [/ae-inbr.xin/]tls://223.5.5.5 218.2.2.2
@@ -27142,6 +27142,7 @@
 [/csgjjt.com/]tls://223.5.5.5 218.2.2.2
 [/csgkjt.com/]tls://223.5.5.5 218.2.2.2
 [/csgky.net/]tls://223.5.5.5 218.2.2.2
+[/csgo2.wiki/]tls://223.5.5.5 218.2.2.2
 [/csgocn.net/]tls://223.5.5.5 218.2.2.2
 [/csgongshui.com/]tls://223.5.5.5 218.2.2.2
 [/csgozbt.com/]tls://223.5.5.5 218.2.2.2
@@ -30731,7 +30732,6 @@
 [/dnscdn004.com/]tls://223.5.5.5 218.2.2.2
 [/dnsce.com/]tls://223.5.5.5 218.2.2.2
 [/dnscnc.com/]tls://223.5.5.5 218.2.2.2
-[/dnscourse.xyz/]tls://223.5.5.5 218.2.2.2
 [/dnsdaquan.com/]tls://223.5.5.5 218.2.2.2
 [/dnsddos.com/]tls://223.5.5.5 218.2.2.2
 [/dnsdizhi.com/]tls://223.5.5.5 218.2.2.2
@@ -48150,6 +48150,7 @@
 [/hopechart.com/]tls://223.5.5.5 218.2.2.2
 [/hopecool.com/]tls://223.5.5.5 218.2.2.2
 [/hopeda.com/]tls://223.5.5.5 218.2.2.2
+[/hopegoo.com/]tls://223.5.5.5 218.2.2.2
 [/hopegoocdn.com/]tls://223.5.5.5 218.2.2.2
 [/hopemedinc.com/]tls://223.5.5.5 218.2.2.2
 [/hopenoah.com/]tls://223.5.5.5 218.2.2.2
@@ -49408,7 +49409,6 @@
 [/hubeiyongtai.com/]tls://223.5.5.5 218.2.2.2
 [/hubeizhengao.com/]tls://223.5.5.5 218.2.2.2
 [/hubiao168.com/]tls://223.5.5.5 218.2.2.2
-[/hubiazhi.com/]tls://223.5.5.5 218.2.2.2
 [/hubing.online/]tls://223.5.5.5 218.2.2.2
 [/hubpd.com/]tls://223.5.5.5 218.2.2.2
 [/hubsound.com/]tls://223.5.5.5 218.2.2.2
@@ -60212,6 +60212,7 @@
 [/kr126.com/]tls://223.5.5.5 218.2.2.2
 [/krahag.com/]tls://223.5.5.5 218.2.2.2
 [/krd168.com/]tls://223.5.5.5 218.2.2.2
+[/krene.com/]tls://223.5.5.5 218.2.2.2
 [/krenzheng.com/]tls://223.5.5.5 218.2.2.2
 [/kridol.com/]tls://223.5.5.5 218.2.2.2
 [/krioqxi.com/]tls://223.5.5.5 218.2.2.2
@@ -75207,6 +75208,7 @@
 [/prcvalve.com/]tls://223.5.5.5 218.2.2.2
 [/precision-biotech.com/]tls://223.5.5.5 218.2.2.2
 [/precision-biz.com/]tls://223.5.5.5 218.2.2.2
+[/prelookvision.com/]tls://223.5.5.5 218.2.2.2
 [/preludeid.com/]tls://223.5.5.5 218.2.2.2
 [/premedglobal.com/]tls://223.5.5.5 218.2.2.2
 [/presenceall.com/]tls://223.5.5.5 218.2.2.2
@@ -103040,6 +103042,7 @@
 [/xn--pss89e6xl72g.com/]tls://223.5.5.5 218.2.2.2
 [/xn--ptua509t.com/]tls://223.5.5.5 218.2.2.2
 [/xn--q20av2y36ac54a.com/]tls://223.5.5.5 218.2.2.2
+[/xn--q2yz96cd1c.com/]tls://223.5.5.5 218.2.2.2
 [/xn--qzwx3ij21azka.com/]tls://223.5.5.5 218.2.2.2
 [/xn--r8s65df7admf92a.com/]tls://223.5.5.5 218.2.2.2
 [/xn--rhqr3ykwbm05aegjqxb.com/]tls://223.5.5.5 218.2.2.2
@@ -103058,6 +103061,7 @@
 [/xn--sdc-l44eu9i.xn--czr694b/]tls://223.5.5.5 218.2.2.2
 [/xn--sgt856gbjl.cc/]tls://223.5.5.5 218.2.2.2
 [/xn--sosw2ge0bs10aoq0a.com/]tls://223.5.5.5 218.2.2.2
+[/xn--sss604efuw.cc/]tls://223.5.5.5 218.2.2.2
 [/xn--sss604efuw.com/]tls://223.5.5.5 218.2.2.2
 [/xn--swts8irvtrtr.com/]tls://223.5.5.5 218.2.2.2
 [/xn--tbtmsj-9x3kw827a.xn--3ds443g/]tls://223.5.5.5 218.2.2.2
