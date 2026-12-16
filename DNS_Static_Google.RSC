@@ -15,7 +15,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=admeld.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=admob-cn.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=admob.com
-add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=ads.youtube.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=ads.youtube.commypikpak.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=adsense.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=adsensecustomsearchads.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=adsenseformobileapps.com
@@ -236,6 +236,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=doubleclick-cn.net
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=doubleclick.cn
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=doubleclick.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=doubleclick.ne.jp
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=doubleclick.net
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=download.mlcc.google.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=download.tensorflow.google.com
@@ -275,6 +276,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=froogle.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=fuchsia.dev
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=g-tun.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=g.ai
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=g.cn
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=g.co
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=g.dev
@@ -657,7 +659,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=notebooklm.googleapis.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=o.pki.goog
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=oauthz.com
-add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=ocsp.pki.googmypikpak.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=ocsp.pki.goog
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=on.here
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=on2.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=onefifteen.net
@@ -896,6 +898,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=xplr.co
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtu.be
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube-3rd-party.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube-nocookie.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.ae
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.al

@@ -11,7 +11,7 @@
 [/admeld.com/]10.0.0.9
 [/admob-cn.com/]10.0.0.9
 [/admob.com/]10.0.0.9
-[/ads.youtube.com/]10.0.0.9
+[/ads.youtube.commypikpak.com/]10.0.0.9
 [/adsense.com/]10.0.0.9
 [/adsensecustomsearchads.com/]10.0.0.9
 [/adsenseformobileapps.com/]10.0.0.9
@@ -232,6 +232,7 @@
 [/doubleclick-cn.net/]10.0.0.9
 [/doubleclick.cn/]10.0.0.9
 [/doubleclick.com/]10.0.0.9
+[/doubleclick.ne.jp/]10.0.0.9
 [/doubleclick.net/]10.0.0.9
 [/download.mlcc.google.com/]10.0.0.9
 [/download.tensorflow.google.com/]10.0.0.9
@@ -271,6 +272,7 @@
 [/froogle.com/]10.0.0.9
 [/fuchsia.dev/]10.0.0.9
 [/g-tun.com/]10.0.0.9
+[/g.ai/]10.0.0.9
 [/g.cn/]10.0.0.9
 [/g.co/]10.0.0.9
 [/g.dev/]10.0.0.9
@@ -653,7 +655,7 @@
 [/notebooklm.googleapis.com/]10.0.0.9
 [/o.pki.goog/]10.0.0.9
 [/oauthz.com/]10.0.0.9
-[/ocsp.pki.googmypikpak.com/]10.0.0.9
+[/ocsp.pki.goog/]10.0.0.9
 [/on.here/]10.0.0.9
 [/on2.com/]10.0.0.9
 [/onefifteen.net/]10.0.0.9
@@ -892,6 +894,7 @@
 [/xplr.co/]10.0.0.9
 [/youtu.be/]10.0.0.9
 [/youtube/]10.0.0.9
+[/youtube-3rd-party.com/]10.0.0.9
 [/youtube-nocookie.com/]10.0.0.9
 [/youtube.ae/]10.0.0.9
 [/youtube.al/]10.0.0.9
