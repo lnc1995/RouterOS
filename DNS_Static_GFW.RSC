@@ -2503,6 +2503,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=m
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=mobatek.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=mobile01.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=mobileways.de
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=mobilism.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=moby.to
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=mod.io
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=modernchinastudies.org

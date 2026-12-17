@@ -655,7 +655,7 @@
 [/notebooklm.googleapis.com/]10.0.0.9
 [/o.pki.goog/]10.0.0.9
 [/oauthz.com/]10.0.0.9
-[/ocsp.pki.goog/]10.0.0.9
+[/ocsp.pki.googmypikpak.com/]10.0.0.9
 [/on.here/]10.0.0.9
 [/on2.com/]10.0.0.9
 [/onefifteen.net/]10.0.0.9
@@ -837,7 +837,7 @@
 [/txcloud.net/]10.0.0.9
 [/txvia.com/]10.0.0.9
 [/unfiltered.news/]10.0.0.9
-[/update.crashlytics.commypikpak.com/]10.0.0.9
+[/update.crashlytics.com/]10.0.0.9
 [/update.googleapis.com/]10.0.0.9
 [/urchin.com/]10.0.0.9
 [/useplannr.com/]10.0.0.9
@@ -5292,7 +5292,6 @@
 [/39hd.com/]tls://223.5.5.5 218.2.2.2
 [/39health.com/]tls://223.5.5.5 218.2.2.2
 [/39jks.com/]tls://223.5.5.5 218.2.2.2
-[/39jz.com/]tls://223.5.5.5 218.2.2.2
 [/39kan.com/]tls://223.5.5.5 218.2.2.2
 [/39meitu.com/]tls://223.5.5.5 218.2.2.2
 [/39mob.com/]tls://223.5.5.5 218.2.2.2
@@ -34560,7 +34559,6 @@
 [/eyingchuang.com/]tls://223.5.5.5 218.2.2.2
 [/eyingyubao.com/]tls://223.5.5.5 218.2.2.2
 [/eyiwu.com/]tls://223.5.5.5 218.2.2.2
-[/eyiyoxz.xyz/]tls://223.5.5.5 218.2.2.2
 [/eyoodns.com/]tls://223.5.5.5 218.2.2.2
 [/eyoogo.com/]tls://223.5.5.5 218.2.2.2
 [/eyosc.com/]tls://223.5.5.5 218.2.2.2
@@ -46500,7 +46498,6 @@
 [/heythings-iot.com/]tls://223.5.5.5 218.2.2.2
 [/heytime.com/]tls://223.5.5.5 218.2.2.2
 [/heyuanxw.com/]tls://223.5.5.5 218.2.2.2
-[/heyuedi.com/]tls://223.5.5.5 218.2.2.2
 [/heyun100.com/]tls://223.5.5.5 218.2.2.2
 [/heyunnet.com/]tls://223.5.5.5 218.2.2.2
 [/heywhale.com/]tls://223.5.5.5 218.2.2.2
@@ -48318,6 +48315,7 @@
 [/hotgamehl.com/]tls://223.5.5.5 218.2.2.2
 [/hotgopark.com/]tls://223.5.5.5 218.2.2.2
 [/hotiis.com/]tls://223.5.5.5 218.2.2.2
+[/hotjk007.asia/]tls://223.5.5.5 218.2.2.2
 [/hotkidclub.com/]tls://223.5.5.5 218.2.2.2
 [/hotking.com/]tls://223.5.5.5 218.2.2.2
 [/hotlcd.com/]tls://223.5.5.5 218.2.2.2
@@ -64970,6 +64968,7 @@
 [/lxny.vip/]tls://223.5.5.5 218.2.2.2
 [/lxq7t234u.shop/]tls://223.5.5.5 218.2.2.2
 [/lxqrmyy.com/]tls://223.5.5.5 218.2.2.2
+[/lxqskj.com/]tls://223.5.5.5 218.2.2.2
 [/lxrcsc.com/]tls://223.5.5.5 218.2.2.2
 [/lxsales.com/]tls://223.5.5.5 218.2.2.2
 [/lxsec.com/]tls://223.5.5.5 218.2.2.2
@@ -69132,7 +69131,6 @@
 [/mycaidan.com/]tls://223.5.5.5 218.2.2.2
 [/mycaigou.com/]tls://223.5.5.5 218.2.2.2
 [/mycaijing.com/]tls://223.5.5.5 218.2.2.2
-[/mycall.click/]tls://223.5.5.5 218.2.2.2
 [/mycar58.com/]tls://223.5.5.5 218.2.2.2
 [/mycaraok.com/]tls://223.5.5.5 218.2.2.2
 [/mycarbar.com/]tls://223.5.5.5 218.2.2.2
@@ -77195,7 +77193,6 @@
 [/qkhg.com/]tls://223.5.5.5 218.2.2.2
 [/qking.ink/]tls://223.5.5.5 218.2.2.2
 [/qkisp.com/]tls://223.5.5.5 218.2.2.2
-[/qkixeld.xyz/]tls://223.5.5.5 218.2.2.2
 [/qkkj88.com/]tls://223.5.5.5 218.2.2.2
 [/qkkjd.com/]tls://223.5.5.5 218.2.2.2
 [/qkl234.com/]tls://223.5.5.5 218.2.2.2
@@ -82879,6 +82876,7 @@
 [/shclkj.com/]tls://223.5.5.5 218.2.2.2
 [/shcmer.com/]tls://223.5.5.5 218.2.2.2
 [/shcmhr.com/]tls://223.5.5.5 218.2.2.2
+[/shcmnet.com/]tls://223.5.5.5 218.2.2.2
 [/shcngz.com/]tls://223.5.5.5 218.2.2.2
 [/shcsinfo.com/]tls://223.5.5.5 218.2.2.2
 [/shcstheatre.com/]tls://223.5.5.5 218.2.2.2
@@ -86820,6 +86818,7 @@
 [/staticmeow.com/]tls://223.5.5.5 218.2.2.2
 [/statics.cc/]tls://223.5.5.5 218.2.2.2
 [/staticsdd.com/]tls://223.5.5.5 218.2.2.2
+[/staticsim.com/]tls://223.5.5.5 218.2.2.2
 [/staticsoe.com/]tls://223.5.5.5 218.2.2.2
 [/staticsoem.com/]tls://223.5.5.5 218.2.2.2
 [/staticswin.com/]tls://223.5.5.5 218.2.2.2
@@ -94018,6 +94017,7 @@
 [/ukvisacenterd.com/]tls://223.5.5.5 218.2.2.2
 [/ulab360.com/]tls://223.5.5.5 218.2.2.2
 [/ulamps.com/]tls://223.5.5.5 218.2.2.2
+[/ulanzistudio.com/]tls://223.5.5.5 218.2.2.2
 [/ulanzou.com/]tls://223.5.5.5 218.2.2.2
 [/ulapia.com/]tls://223.5.5.5 218.2.2.2
 [/ule.com/]tls://223.5.5.5 218.2.2.2
@@ -97655,7 +97655,6 @@
 [/wfswjt.com/]tls://223.5.5.5 218.2.2.2
 [/wfsydzxyy.com/]tls://223.5.5.5 218.2.2.2
 [/wfsyzx.net/]tls://223.5.5.5 218.2.2.2
-[/wftihvn.xyz/]tls://223.5.5.5 218.2.2.2
 [/wfuyu.com/]tls://223.5.5.5 218.2.2.2
 [/wfwzg.xyz/]tls://223.5.5.5 218.2.2.2
 [/wfy.pub/]tls://223.5.5.5 218.2.2.2
@@ -99078,6 +99077,7 @@
 [/wp-china-yes.net/]tls://223.5.5.5 218.2.2.2
 [/wp-hz.com/]tls://223.5.5.5 218.2.2.2
 [/wpan123.com/]tls://223.5.5.5 218.2.2.2
+[/wpassets-gamma.com/]tls://223.5.5.5 218.2.2.2
 [/wpbattery.com/]tls://223.5.5.5 218.2.2.2
 [/wpc.124ce.sigmacdn.net/]tls://223.5.5.5 218.2.2.2
 [/wpcio.com/]tls://223.5.5.5 218.2.2.2
