@@ -1078,6 +1078,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=e
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=eevpn.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=efksoft.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=efukt.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=ehgt.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=eic-av.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=eireinikotaerukai.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=eksisozluk.com
@@ -2088,6 +2089,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=i
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=itemfix.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=itiger.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=itigerup.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=itsacg.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=itshidden.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=itweet.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=iuhrdf.org
@@ -2656,6 +2658,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=n
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nfscofficial.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nftstorage.link
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nga.mil
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nhentai.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nhentai.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nic.cz.cc
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nic.gov

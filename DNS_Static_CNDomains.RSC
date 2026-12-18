@@ -37839,6 +37839,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=geoidc.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=geolong.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=geometryauto.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=geometryworkshopgames.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=geons.host
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=geosheen.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=geospatialsmart.com
@@ -77516,6 +77517,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=radleybagssaleuk.org
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=radnova.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=rafflesmedicalchina.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=ragbear.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=ragdgs.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=rahisystems-cn.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=raidc.com
@@ -96897,6 +96899,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=whmxrj.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=whmylike.cc
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=whmzkf.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=whmzwltech.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=whnewcando.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=whnfc.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=whnyd.com
@@ -112220,6 +112223,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zp515.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zparking-tech.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zpascal.net
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zpath.vip
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zpb365.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zpc-cn.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zpcdi.com

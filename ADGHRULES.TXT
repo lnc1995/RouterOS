@@ -11,7 +11,7 @@
 [/admeld.com/]10.0.0.9
 [/admob-cn.com/]10.0.0.9
 [/admob.com/]10.0.0.9
-[/ads.youtube.com/]10.0.0.9
+[/ads.youtube.commypikpak.com/]10.0.0.9
 [/adsense.com/]10.0.0.9
 [/adsensecustomsearchads.com/]10.0.0.9
 [/adsenseformobileapps.com/]10.0.0.9
@@ -655,7 +655,7 @@
 [/notebooklm.googleapis.com/]10.0.0.9
 [/o.pki.goog/]10.0.0.9
 [/oauthz.com/]10.0.0.9
-[/ocsp.pki.googmypikpak.com/]10.0.0.9
+[/ocsp.pki.goog/]10.0.0.9
 [/on.here/]10.0.0.9
 [/on2.com/]10.0.0.9
 [/onefifteen.net/]10.0.0.9
@@ -38898,6 +38898,7 @@
 [/geoidc.com/]tls://223.5.5.5 218.2.2.2
 [/geolong.com/]tls://223.5.5.5 218.2.2.2
 [/geometryauto.com/]tls://223.5.5.5 218.2.2.2
+[/geometryworkshopgames.com/]tls://223.5.5.5 218.2.2.2
 [/geons.host/]tls://223.5.5.5 218.2.2.2
 [/geosheen.com/]tls://223.5.5.5 218.2.2.2
 [/geospatialsmart.com/]tls://223.5.5.5 218.2.2.2
@@ -78575,6 +78576,7 @@
 [/radleybagssaleuk.org/]tls://223.5.5.5 218.2.2.2
 [/radnova.com/]tls://223.5.5.5 218.2.2.2
 [/rafflesmedicalchina.com/]tls://223.5.5.5 218.2.2.2
+[/ragbear.com/]tls://223.5.5.5 218.2.2.2
 [/ragdgs.com/]tls://223.5.5.5 218.2.2.2
 [/rahisystems-cn.com/]tls://223.5.5.5 218.2.2.2
 [/raidc.com/]tls://223.5.5.5 218.2.2.2
@@ -97956,6 +97958,7 @@
 [/whmxrj.com/]tls://223.5.5.5 218.2.2.2
 [/whmylike.cc/]tls://223.5.5.5 218.2.2.2
 [/whmzkf.com/]tls://223.5.5.5 218.2.2.2
+[/whmzwltech.com/]tls://223.5.5.5 218.2.2.2
 [/whnewcando.com/]tls://223.5.5.5 218.2.2.2
 [/whnfc.com/]tls://223.5.5.5 218.2.2.2
 [/whnyd.com/]tls://223.5.5.5 218.2.2.2
@@ -113279,6 +113282,7 @@
 [/zp515.com/]tls://223.5.5.5 218.2.2.2
 [/zparking-tech.com/]tls://223.5.5.5 218.2.2.2
 [/zpascal.net/]tls://223.5.5.5 218.2.2.2
+[/zpath.vip/]tls://223.5.5.5 218.2.2.2
 [/zpb365.com/]tls://223.5.5.5 218.2.2.2
 [/zpc-cn.com/]tls://223.5.5.5 218.2.2.2
 [/zpcdi.com/]tls://223.5.5.5 218.2.2.2

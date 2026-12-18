@@ -229,6 +229,7 @@ add address=101.36.88.0/21 list=CNIP_List
 add address=101.37.0.0/16 list=CNIP_List
 add address=101.38.0.0/15 list=CNIP_List
 add address=101.39.0.0/16 list=CNIP_List
+add address=101.39.224.0/20 list=CNIP_List
 add address=101.4.0.0/14 list=CNIP_List
 add address=101.40.0.0/14 list=CNIP_List
 add address=101.40.0.0/16 list=CNIP_List
