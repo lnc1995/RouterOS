@@ -11,7 +11,7 @@
 [/admeld.com/]10.0.0.9
 [/admob-cn.com/]10.0.0.9
 [/admob.com/]10.0.0.9
-[/ads.youtube.com/]10.0.0.9
+[/ads.youtube.commypikpak.com/]10.0.0.9
 [/adsense.com/]10.0.0.9
 [/adsensecustomsearchads.com/]10.0.0.9
 [/adsenseformobileapps.com/]10.0.0.9
@@ -643,7 +643,7 @@
 [/moodstocks.com/]10.0.0.9
 [/mtalk-dev.google.com/]10.0.0.9
 [/mtalk-staging.google.com/]10.0.0.9
-[/mtalk.google.commypikpak.com/]10.0.0.9
+[/mtalk.google.com/]10.0.0.9
 [/mtalk4.google.com/]10.0.0.9
 [/mypikpak.net/]10.0.0.9
 [/near.by/]10.0.0.9
@@ -16935,6 +16935,7 @@
 [/bingganqy.com/]tls://223.5.5.5 218.2.2.2
 [/binggo.com/]tls://223.5.5.5 218.2.2.2
 [/binghelengmei.com/]tls://223.5.5.5 218.2.2.2
+[/bingimg.xyz/]tls://223.5.5.5 218.2.2.2
 [/bingjo.com/]tls://223.5.5.5 218.2.2.2
 [/binglai.net/]tls://223.5.5.5 218.2.2.2
 [/binglanggu.com/]tls://223.5.5.5 218.2.2.2
@@ -29314,6 +29315,7 @@
 [/debaochina.com/]tls://223.5.5.5 218.2.2.2
 [/deben.me/]tls://223.5.5.5 218.2.2.2
 [/debian-cdn.org/]tls://223.5.5.5 218.2.2.2
+[/debug.group/]tls://223.5.5.5 218.2.2.2
 [/debug.moe/]tls://223.5.5.5 218.2.2.2
 [/debugdump.com/]tls://223.5.5.5 218.2.2.2
 [/debugo.com/]tls://223.5.5.5 218.2.2.2
@@ -32866,6 +32868,7 @@
 [/echo-isoftstone.com/]tls://223.5.5.5 218.2.2.2
 [/echo188.com/]tls://223.5.5.5 218.2.2.2
 [/echoing.tech/]tls://223.5.5.5 218.2.2.2
+[/echooai.com/]tls://223.5.5.5 218.2.2.2
 [/echoteen.com/]tls://223.5.5.5 218.2.2.2
 [/echovelle.com/]tls://223.5.5.5 218.2.2.2
 [/echu-cable.com/]tls://223.5.5.5 218.2.2.2
@@ -33265,7 +33268,6 @@
 [/egoint.com/]tls://223.5.5.5 218.2.2.2
 [/egongzheng.com/]tls://223.5.5.5 218.2.2.2
 [/egonlin.com/]tls://223.5.5.5 218.2.2.2
-[/egooad.com/]tls://223.5.5.5 218.2.2.2
 [/egood995.com/]tls://223.5.5.5 218.2.2.2
 [/egoonet.com/]tls://223.5.5.5 218.2.2.2
 [/egotops.com/]tls://223.5.5.5 218.2.2.2
@@ -35194,6 +35196,7 @@
 [/fayufaguo.com/]tls://223.5.5.5 218.2.2.2
 [/fazhi12368.com/]tls://223.5.5.5 218.2.2.2
 [/fazhijx.com/]tls://223.5.5.5 218.2.2.2
+[/fazhipro.com/]tls://223.5.5.5 218.2.2.2
 [/fazz.fun/]tls://223.5.5.5 218.2.2.2
 [/fb32dc52302e6b9b.com/]tls://223.5.5.5 218.2.2.2
 [/fb46cd5483f029aa.com/]tls://223.5.5.5 218.2.2.2
@@ -36248,6 +36251,7 @@
 [/flash8.net/]tls://223.5.5.5 218.2.2.2
 [/flash8f.com/]tls://223.5.5.5 218.2.2.2
 [/flashcat.cloud/]tls://223.5.5.5 218.2.2.2
+[/flashduty.com/]tls://223.5.5.5 218.2.2.2
 [/flashgame163.com/]tls://223.5.5.5 218.2.2.2
 [/flashgene.com/]tls://223.5.5.5 218.2.2.2
 [/flashkrypton.com/]tls://223.5.5.5 218.2.2.2
@@ -40165,7 +40169,6 @@
 [/gocea.net/]tls://223.5.5.5 218.2.2.2
 [/goclee.com/]tls://223.5.5.5 218.2.2.2
 [/gocn.vip/]tls://223.5.5.5 218.2.2.2
-[/gocye.com/]tls://223.5.5.5 218.2.2.2
 [/godaily.org/]tls://223.5.5.5 218.2.2.2
 [/godasai.com/]tls://223.5.5.5 218.2.2.2
 [/godbiao.com/]tls://223.5.5.5 218.2.2.2
@@ -48370,6 +48373,7 @@
 [/houqinbao.com/]tls://223.5.5.5 218.2.2.2
 [/houqun.net/]tls://223.5.5.5 218.2.2.2
 [/houquner.com/]tls://223.5.5.5 218.2.2.2
+[/hourenlx.com/]tls://223.5.5.5 218.2.2.2
 [/hourui-arch.net/]tls://223.5.5.5 218.2.2.2
 [/house086.com/]tls://223.5.5.5 218.2.2.2
 [/house178.com/]tls://223.5.5.5 218.2.2.2
@@ -76638,6 +76642,7 @@
 [/qijiapay.com/]tls://223.5.5.5 218.2.2.2
 [/qijiayoudao.net/]tls://223.5.5.5 218.2.2.2
 [/qijilvxing.com/]tls://223.5.5.5 218.2.2.2
+[/qijing.net/]tls://223.5.5.5 218.2.2.2
 [/qijishow.com/]tls://223.5.5.5 218.2.2.2
 [/qijishu.com/]tls://223.5.5.5 218.2.2.2
 [/qijiyun.vip/]tls://223.5.5.5 218.2.2.2
@@ -77383,7 +77388,6 @@
 [/qq190.com/]tls://223.5.5.5 218.2.2.2
 [/qq190.net/]tls://223.5.5.5 218.2.2.2
 [/qq260.com/]tls://223.5.5.5 218.2.2.2
-[/qq2tdd0xx.com/]tls://223.5.5.5 218.2.2.2
 [/qq3366.net/]tls://223.5.5.5 218.2.2.2
 [/qq3xkm64kavh.com/]tls://223.5.5.5 218.2.2.2
 [/qq499.com/]tls://223.5.5.5 218.2.2.2
@@ -98164,7 +98168,6 @@
 [/wifenxiao.com/]tls://223.5.5.5 218.2.2.2
 [/wifi.com/]tls://223.5.5.5 218.2.2.2
 [/wifi188.com/]tls://223.5.5.5 218.2.2.2
-[/wifi33.com/]tls://223.5.5.5 218.2.2.2
 [/wifi6667.com/]tls://223.5.5.5 218.2.2.2
 [/wifi8.com/]tls://223.5.5.5 218.2.2.2
 [/wifiapi.net/]tls://223.5.5.5 218.2.2.2
@@ -100550,6 +100553,7 @@
 [/xcxwo.com/]tls://223.5.5.5 218.2.2.2
 [/xcxymw.com/]tls://223.5.5.5 218.2.2.2
 [/xcxzww.com/]tls://223.5.5.5 218.2.2.2
+[/xcyaigc.com/]tls://223.5.5.5 218.2.2.2
 [/xcyg.net/]tls://223.5.5.5 218.2.2.2
 [/xcz.im/]tls://223.5.5.5 218.2.2.2
 [/xczhmzb.com/]tls://223.5.5.5 218.2.2.2
@@ -109206,7 +109210,6 @@
 [/yxtvg.com/]tls://223.5.5.5 218.2.2.2
 [/yxuankeji.com/]tls://223.5.5.5 218.2.2.2
 [/yxun.net/]tls://223.5.5.5 218.2.2.2
-[/yxwg21lyyn.com/]tls://223.5.5.5 218.2.2.2
 [/yxwh5.com/]tls://223.5.5.5 218.2.2.2
 [/yxwic.com/]tls://223.5.5.5 218.2.2.2
 [/yxwsgame.com/]tls://223.5.5.5 218.2.2.2
