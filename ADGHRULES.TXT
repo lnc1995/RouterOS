@@ -11,7 +11,7 @@
 [/admeld.com/]10.0.0.9
 [/admob-cn.com/]10.0.0.9
 [/admob.com/]10.0.0.9
-[/ads.youtube.commypikpak.com/]10.0.0.9
+[/ads.youtube.com/]10.0.0.9
 [/adsense.com/]10.0.0.9
 [/adsensecustomsearchads.com/]10.0.0.9
 [/adsenseformobileapps.com/]10.0.0.9
@@ -22,32 +22,19 @@
 [/adwords-community.com/]10.0.0.9
 [/adwords.com/]10.0.0.9
 [/adwordsexpress.com/]10.0.0.9
-[/ai.google.dev/]10.0.0.9
 [/ai.studio/]10.0.0.9
-[/aicode.clients.google.com/]10.0.0.9
-[/aicode.clients6.google.com/]10.0.0.9
-[/alkalicore-pa.clients.google.com/]10.0.0.9
-[/alkalicore-pa.clients6.google.com/]10.0.0.9
-[/alkalimakersuite-pa.clients.google.com/]10.0.0.9
-[/alkalimakersuite-pa.clients6.google.com/]10.0.0.9
 [/alt1-mtalk.google.com/]10.0.0.9
 [/alt2-mtalk.google.com/]10.0.0.9
 [/alt3-mtalk.google.com/]10.0.0.9
 [/alt4-mtalk.google.com/]10.0.0.9
 [/alt5-mtalk.google.com/]10.0.0.9
 [/alt6-mtalk.google.com/]10.0.0.9
-[/alt7-mtalk.google.com/]10.0.0.9
-[/alt8-mtalk.google.com/]10.0.0.9
 [/analytics-alv.google.com/]10.0.0.9
 [/analytics.google.com/]10.0.0.9
 [/android/]10.0.0.9
 [/android.com/]10.0.0.9
-[/android.googlesource.com/]10.0.0.9
 [/androidify.com/]10.0.0.9
 [/angulardart.org/]10.0.0.9
-[/antigravity-pa.googleapis.com/]10.0.0.9
-[/antigravity.googleapis.com/]10.0.0.9
-[/antigravity.static.usercontent.goog/]10.0.0.9
 [/api.ai/]10.0.0.9
 [/apigee.com/]10.0.0.9
 [/app-ads-services.com/]10.0.0.9
@@ -59,9 +46,6 @@
 [/appbridge.io/]10.0.0.9
 [/appbridge.it/]10.0.0.9
 [/apps5.oingo.com/]10.0.0.9
-[/appsgenaiserver-pa.clients.google.com/]10.0.0.9
-[/appsgenaiserver-pa.clients6.google.com/]10.0.0.9
-[/appsgenaiserver-pa.googleapis.com/]10.0.0.9
 [/appspot.com/]10.0.0.9
 [/apture.com/]10.0.0.9
 [/area120.com/]10.0.0.9
@@ -183,11 +167,8 @@
 [/clickserve.cc-dt.com/]10.0.0.9
 [/clickserve.dartsearch.net/]10.0.0.9
 [/clickserver.googleads.com/]10.0.0.9
-[/clients1.google.com/]10.0.0.9
 [/clientservices.googleapis.com/]10.0.0.9
-[/cloudaicompanion.googleapis.com/]10.0.0.9
 [/cloudburstresearch.com/]10.0.0.9
-[/cloudcode-pa.googleapis.com/]10.0.0.9
 [/cloudfunctions.net/]10.0.0.9
 [/cloudproxy.app/]10.0.0.9
 [/cloudrobotics.com/]10.0.0.9
@@ -209,7 +190,6 @@
 [/crr.com/]10.0.0.9
 [/cs4hs.com/]10.0.0.9
 [/csi.gstatic.com/]10.0.0.9
-[/daily-cloudcode-pa.googleapis.com/]10.0.0.9
 [/dart.dev/]10.0.0.9
 [/dartlang.org/]10.0.0.9
 [/dartpad.dev/]10.0.0.9
@@ -246,22 +226,11 @@
 [/firebase-settings.crashlytics.com/]10.0.0.9
 [/firebase.com/]10.0.0.9
 [/firebase.dev/]10.0.0.9
-[/firebase.googleapis.com/]10.0.0.9
 [/firebase.io/]10.0.0.9
 [/firebaseapp.com/]10.0.0.9
-[/firebaseappcheck.googleapis.com/]10.0.0.9
-[/firebaseappdistribution.googleapis.com/]10.0.0.9
-[/firebaseapptesters.googleapis.com/]10.0.0.9
-[/firebasedynamiclinks-ipv4.googleapis.com/]10.0.0.9
-[/firebasedynamiclinks-ipv6.googleapis.com/]10.0.0.9
-[/firebasedynamiclinks.googleapis.com/]10.0.0.9
-[/firebaseinappmessaging.googleapis.com/]10.0.0.9
-[/firebaseinstallations.googleapis.com/]10.0.0.9
 [/firebaseio.com/]10.0.0.9
 [/firebaselogging-pa.googleapis.com/]10.0.0.9
 [/firebaselogging.googleapis.com/]10.0.0.9
-[/firebaseperusertopics-pa.googleapis.com/]10.0.0.9
-[/firebaseremoteconfig.googleapis.com/]10.0.0.9
 [/fitbit.com/]10.0.0.9
 [/flutter.dev/]10.0.0.9
 [/flutterapp.com/]10.0.0.9
@@ -284,8 +253,6 @@
 [/gateway.dev/]10.0.0.9
 [/gbiz/]10.0.0.9
 [/gcr.io/]10.0.0.9
-[/geminiweb-pa.clients.google.com/]10.0.0.9
-[/geminiweb-pa.clients6.google.com/]10.0.0.9
 [/gemma.ai/]10.0.0.9
 [/gerritcodereview.com/]10.0.0.9
 [/get.app/]10.0.0.9
@@ -641,18 +608,13 @@
 [/mobileads.google.com/]10.0.0.9
 [/mobileview.page/]10.0.0.9
 [/moodstocks.com/]10.0.0.9
-[/mtalk-dev.google.com/]10.0.0.9
-[/mtalk-staging.google.com/]10.0.0.9
 [/mtalk.google.com/]10.0.0.9
-[/mtalk4.google.com/]10.0.0.9
 [/mypikpak.net/]10.0.0.9
 [/near.by/]10.0.0.9
 [/nest.com/]10.0.0.9
 [/new.day/]10.0.0.9
 [/nexus/]10.0.0.9
 [/nomulus.foo/]10.0.0.9
-[/notebooklm-pa.googleapis.com/]10.0.0.9
-[/notebooklm.googleapis.com/]10.0.0.9
 [/o.pki.goog/]10.0.0.9
 [/oauthz.com/]10.0.0.9
 [/ocsp.pki.goog/]10.0.0.9
@@ -685,11 +647,9 @@
 [/pittpatt.com/]10.0.0.9
 [/pixate.com/]10.0.0.9
 [/pki-goog.l.google.com/]10.0.0.9
-[/pki.google.com/]10.0.0.9
 [/polymer-project.org/]10.0.0.9
 [/polymerproject.org/]10.0.0.9
 [/postini.com/]10.0.0.9
-[/preprod-publicca.googleapis.com/]10.0.0.9
 [/privacysandbox.com/]10.0.0.9
 [/prod-controlbe.floonet.goog/]10.0.0.9
 [/prod-databe.floonet.goog/]10.0.0.9
@@ -697,7 +657,6 @@
 [/projectara.com/]10.0.0.9
 [/projectbaseline.com/]10.0.0.9
 [/pub.dev/]10.0.0.9
-[/publicca.googleapis.com/]10.0.0.9
 [/publishproxy.com/]10.0.0.9
 [/qiao-cn.com/]10.0.0.9
 [/qpx.googleflights.net/]10.0.0.9
@@ -725,82 +684,6 @@
 [/savethedate.foo/]10.0.0.9
 [/saynow.com/]10.0.0.9
 [/schemer.com/]10.0.0.9
-[/scholar.google.ae/]10.0.0.9
-[/scholar.google.at/]10.0.0.9
-[/scholar.google.be/]10.0.0.9
-[/scholar.google.bg/]10.0.0.9
-[/scholar.google.ca/]10.0.0.9
-[/scholar.google.cat/]10.0.0.9
-[/scholar.google.ch/]10.0.0.9
-[/scholar.google.cl/]10.0.0.9
-[/scholar.google.cn/]10.0.0.9
-[/scholar.google.co.cr/]10.0.0.9
-[/scholar.google.co.id/]10.0.0.9
-[/scholar.google.co.il/]10.0.0.9
-[/scholar.google.co.in/]10.0.0.9
-[/scholar.google.co.jp/]10.0.0.9
-[/scholar.google.co.kr/]10.0.0.9
-[/scholar.google.co.nz/]10.0.0.9
-[/scholar.google.co.th/]10.0.0.9
-[/scholar.google.co.uk/]10.0.0.9
-[/scholar.google.co.ve/]10.0.0.9
-[/scholar.google.co.za/]10.0.0.9
-[/scholar.google.com/]10.0.0.9
-[/scholar.google.com.ar/]10.0.0.9
-[/scholar.google.com.au/]10.0.0.9
-[/scholar.google.com.bo/]10.0.0.9
-[/scholar.google.com.br/]10.0.0.9
-[/scholar.google.com.co/]10.0.0.9
-[/scholar.google.com.cu/]10.0.0.9
-[/scholar.google.com.do/]10.0.0.9
-[/scholar.google.com.ec/]10.0.0.9
-[/scholar.google.com.eg/]10.0.0.9
-[/scholar.google.com.gt/]10.0.0.9
-[/scholar.google.com.hk/]10.0.0.9
-[/scholar.google.com.ly/]10.0.0.9
-[/scholar.google.com.mx/]10.0.0.9
-[/scholar.google.com.my/]10.0.0.9
-[/scholar.google.com.ni/]10.0.0.9
-[/scholar.google.com.pa/]10.0.0.9
-[/scholar.google.com.pe/]10.0.0.9
-[/scholar.google.com.ph/]10.0.0.9
-[/scholar.google.com.pk/]10.0.0.9
-[/scholar.google.com.pr/]10.0.0.9
-[/scholar.google.com.py/]10.0.0.9
-[/scholar.google.com.sg/]10.0.0.9
-[/scholar.google.com.sv/]10.0.0.9
-[/scholar.google.com.tr/]10.0.0.9
-[/scholar.google.com.tw/]10.0.0.9
-[/scholar.google.com.ua/]10.0.0.9
-[/scholar.google.com.uy/]10.0.0.9
-[/scholar.google.com.vn/]10.0.0.9
-[/scholar.google.cz/]10.0.0.9
-[/scholar.google.de/]10.0.0.9
-[/scholar.google.dk/]10.0.0.9
-[/scholar.google.es/]10.0.0.9
-[/scholar.google.fi/]10.0.0.9
-[/scholar.google.fr/]10.0.0.9
-[/scholar.google.gr/]10.0.0.9
-[/scholar.google.hn/]10.0.0.9
-[/scholar.google.hr/]10.0.0.9
-[/scholar.google.hu/]10.0.0.9
-[/scholar.google.is/]10.0.0.9
-[/scholar.google.it/]10.0.0.9
-[/scholar.google.li/]10.0.0.9
-[/scholar.google.lt/]10.0.0.9
-[/scholar.google.lu/]10.0.0.9
-[/scholar.google.lv/]10.0.0.9
-[/scholar.google.nl/]10.0.0.9
-[/scholar.google.no/]10.0.0.9
-[/scholar.google.pl/]10.0.0.9
-[/scholar.google.pt/]10.0.0.9
-[/scholar.google.ro/]10.0.0.9
-[/scholar.google.ru/]10.0.0.9
-[/scholar.google.se/]10.0.0.9
-[/scholar.google.si/]10.0.0.9
-[/scholar.google.sk/]10.0.0.9
-[/scholar.googleusercontent.com/]10.0.0.9
-[/scholar.l.google.com/]10.0.0.9
 [/screenwisetrends.com/]10.0.0.9
 [/screenwisetrendspanel.com/]10.0.0.9
 [/service.urchin.com/]10.0.0.9
@@ -856,8 +739,6 @@
 [/web.app/]10.0.0.9
 [/web.dev/]10.0.0.9
 [/webappfieldguide.com/]10.0.0.9
-[/webchannel-alkalimakersuite-pa.clients.google.com/]10.0.0.9
-[/webchannel-alkalimakersuite-pa.clients6.google.com/]10.0.0.9
 [/webmproject.org/]10.0.0.9
 [/webpkgcache.com/]10.0.0.9
 [/webrtc.org/]10.0.0.9
@@ -878,7 +759,7 @@
 [/www.gstatic.com/]10.0.0.9
 [/www.pxcc.com/]10.0.0.9
 [/www.recaptcha-cn.net/]10.0.0.9
-[/www.recaptcha.net/]10.0.0.9
+[/www.recaptcha.netmypikpak.com/]10.0.0.9
 [/x.company/]10.0.0.9
 [/x.team/]10.0.0.9
 [/xn--9kr7l.com/]10.0.0.9
@@ -1059,7 +940,6 @@
 [/youtubekids.com/]10.0.0.9
 [/youtubemobilesupport.com/]10.0.0.9
 [/yt.be/]10.0.0.9
-[/yt3.googleusercontent.com/]10.0.0.9
 [/ytimg.com/]10.0.0.9
 [/zukunftswerkstatt.de/]10.0.0.9
 [/0.xn--czrs0t/]tls://223.5.5.5 218.2.2.2
@@ -9948,6 +9828,7 @@
 [/950901.com/]tls://223.5.5.5 218.2.2.2
 [/95095.com/]tls://223.5.5.5 218.2.2.2
 [/950c6df3c6ee90b1.com/]tls://223.5.5.5 218.2.2.2
+[/950k835945.cc/]tls://223.5.5.5 218.2.2.2
 [/95105105.com/]tls://223.5.5.5 218.2.2.2
 [/95105369.com/]tls://223.5.5.5 218.2.2.2
 [/95105555.com/]tls://223.5.5.5 218.2.2.2
@@ -10597,7 +10478,6 @@
 [/a61cee76f4df41b1.com/]tls://223.5.5.5 218.2.2.2
 [/a6562752811032.beer/]tls://223.5.5.5 218.2.2.2
 [/a6api.com/]tls://223.5.5.5 218.2.2.2
-[/a6api.vip/]tls://223.5.5.5 218.2.2.2
 [/a6h8.com/]tls://223.5.5.5 218.2.2.2
 [/a700in.ren/]tls://223.5.5.5 218.2.2.2
 [/a74be6c3e1021.beer/]tls://223.5.5.5 218.2.2.2
@@ -44851,6 +44731,7 @@
 [/haoayi.xyz/]tls://223.5.5.5 218.2.2.2
 [/haobangni.com/]tls://223.5.5.5 218.2.2.2
 [/haobangscm.com/]tls://223.5.5.5 218.2.2.2
+[/haobird.site/]tls://223.5.5.5 218.2.2.2
 [/haobtc.com/]tls://223.5.5.5 218.2.2.2
 [/haocai.com/]tls://223.5.5.5 218.2.2.2
 [/haocaiqi.net/]tls://223.5.5.5 218.2.2.2
@@ -62314,7 +62195,6 @@
 [/letwind.com/]tls://223.5.5.5 218.2.2.2
 [/letwx.com/]tls://223.5.5.5 218.2.2.2
 [/leuok.com/]tls://223.5.5.5 218.2.2.2
-[/leux.net/]tls://223.5.5.5 218.2.2.2
 [/levc.com/]tls://223.5.5.5 218.2.2.2
 [/levcauto.com/]tls://223.5.5.5 218.2.2.2
 [/levect.com/]tls://223.5.5.5 218.2.2.2
@@ -90131,6 +90011,7 @@
 [/tegoushe.com/]tls://223.5.5.5 218.2.2.2
 [/tegvzpvz.com/]tls://223.5.5.5 218.2.2.2
 [/tehang.com/]tls://223.5.5.5 218.2.2.2
+[/tehd2r.com/]tls://223.5.5.5 218.2.2.2
 [/tehlin-bj.com/]tls://223.5.5.5 218.2.2.2
 [/tehub.com/]tls://223.5.5.5 218.2.2.2
 [/tehuituan.com/]tls://223.5.5.5 218.2.2.2
@@ -106324,6 +106205,7 @@
 [/yinuoedu.net/]tls://223.5.5.5 218.2.2.2
 [/yinuofuli.com/]tls://223.5.5.5 218.2.2.2
 [/yinuotech.com/]tls://223.5.5.5 218.2.2.2
+[/yinxhu.com/]tls://223.5.5.5 218.2.2.2
 [/yinxiang.com/]tls://223.5.5.5 218.2.2.2
 [/yinxiangart.com/]tls://223.5.5.5 218.2.2.2
 [/yinxianggame.com/]tls://223.5.5.5 218.2.2.2
@@ -106378,6 +106260,7 @@
 [/yiqi.com/]tls://223.5.5.5 218.2.2.2
 [/yiqi35.com/]tls://223.5.5.5 218.2.2.2
 [/yiqi4.com/]tls://223.5.5.5 218.2.2.2
+[/yiqiaigc.com/]tls://223.5.5.5 218.2.2.2
 [/yiqianbao.com/]tls://223.5.5.5 218.2.2.2
 [/yiqianbao.net/]tls://223.5.5.5 218.2.2.2
 [/yiqianlian.com/]tls://223.5.5.5 218.2.2.2
@@ -110063,6 +109946,7 @@
 [/zen-est.com/]tls://223.5.5.5 218.2.2.2
 [/zencheer.com/]tls://223.5.5.5 218.2.2.2
 [/zengenti.com/]tls://223.5.5.5 218.2.2.2
+[/zengjt.com/]tls://223.5.5.5 218.2.2.2
 [/zengjunpeng.com/]tls://223.5.5.5 218.2.2.2
 [/zengjunyin.com/]tls://223.5.5.5 218.2.2.2
 [/zenglong3d.com/]tls://223.5.5.5 218.2.2.2
@@ -112785,6 +112669,7 @@
 [/zjxindongyang.com/]tls://223.5.5.5 218.2.2.2
 [/zjxindu.com/]tls://223.5.5.5 218.2.2.2
 [/zjxinghe.com/]tls://223.5.5.5 218.2.2.2
+[/zjxingyun.xin/]tls://223.5.5.5 218.2.2.2
 [/zjxinyun.com/]tls://223.5.5.5 218.2.2.2
 [/zjxjrc.com/]tls://223.5.5.5 218.2.2.2
 [/zjxlmb.com/]tls://223.5.5.5 218.2.2.2
