@@ -4090,6 +4090,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=w
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=weijingsheng.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=weiming.info
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=weisuo.ws
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=welib.gl
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=welt.de
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=wemigrate.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=wengewang.org

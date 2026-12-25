@@ -22,6 +22,7 @@
 [/adwords-community.com/]10.0.0.9
 [/adwords.com/]10.0.0.9
 [/adwordsexpress.com/]10.0.0.9
+[/ai.dev/]10.0.0.9
 [/ai.studio/]10.0.0.9
 [/alt1-mtalk.google.com/]10.0.0.9
 [/alt2-mtalk.google.com/]10.0.0.9

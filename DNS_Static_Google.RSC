@@ -26,6 +26,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=adwords-community.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=adwords.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=adwordsexpress.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=ai.dev
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=ai.studio
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=alt1-mtalk.google.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=alt2-mtalk.google.com
