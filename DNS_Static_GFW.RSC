@@ -207,6 +207,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=a
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=annas-archive.gd
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=annas-archive.gl
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=annas-archive.pk
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=anntw.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=anobii.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=anonfiles.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=anonymouse.org
@@ -290,6 +291,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=a
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=asiansexdiary.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=asiaone.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=asiasociety.org
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=asiatimes.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=ask.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=askstudent.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=askynz.net
@@ -546,10 +548,12 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=b
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=bullogger.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=bumingbai.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=bunbunhk.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=bunshun.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=busayari.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=business-humanrights.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=business.page
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=businessinsider.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=businessinsider.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=businesstoday.com.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=busu.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=buygpt.pro
@@ -631,6 +635,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=c
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cdn.softlayer.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cdn.statically.io
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cdninstagram.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cdns.com.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cdp1998.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cdp2006.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cdpeu.org
@@ -672,6 +677,8 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=c
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=chenshan20042005.wordpress.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cherrysave.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=chhongbi.org
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=chiangraitimes.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=chibanippo.co.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=chii.in
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=china-mmm.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=china-review.com.ua
@@ -729,6 +736,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=c
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=chromeexperiments.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=chromestatus.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cht.com.tw
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=chugoku-np.co.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=ci-en.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cia.gov
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cici.com
@@ -784,6 +792,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=c
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cnbbnews.wordpress.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cnbeta.com.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cnd.org
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cnews.com.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cnnews.chosun.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cnpolitics.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=cnyes.com
@@ -949,6 +958,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=d
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=devpn.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=devv.ai
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=dh.net
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=diamond.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=diaoyuislands.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=digiland.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=digisfera.com
@@ -1467,6 +1477,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=g
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=global.bing.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=global.ssl.fastly.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=globaljihad.net
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=globalnewstv.com.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=globalrescue.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=globalvoices.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=globalvoicesonline.org
@@ -1774,6 +1785,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=g
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=guangming.com.my
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=guishan.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=gumroad.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=gunosy.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=gunsamerica.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=gutteruncensored.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=gvlib.com
@@ -1880,6 +1892,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=h
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=hmvdigital.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=hnjhj.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=hojemacau.com.mo
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=hokkaido-np.co.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=hola.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=hola.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=hole.thu.monster
@@ -1957,6 +1970,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=h
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=hyperbeam.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=hyperrate.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=hypothes.is
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=i-meihua.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=i-scmp.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=i.111666.best
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=i.lithium.com
@@ -2100,6 +2114,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=i
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=ixquick.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=iyouport.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=iyouport.org
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=j-cast.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=j.mp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=jable.tv
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=jamestown.org
@@ -2121,6 +2136,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=j
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=javlibrary.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=javmobile.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=javseen.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=jbpress.ismedia.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=jcpenney.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=jex.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=jgoodies.com
@@ -2167,6 +2183,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=k
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kagyuoffice.org.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kakao.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kanald.com.tr
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kanaloco.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kannewyork.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kanshifang.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kantie.org
@@ -2204,6 +2221,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=k
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kkbox.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kknews.cc
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=knowyourmeme.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kobe-np.co.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kobo.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kobobooks.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kompozer.net
@@ -2223,6 +2241,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=k
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kwcg.ca
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kwongwah.com.my
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kxsw.life
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kyoto-np.co.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kzaobao.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=kzeng.info
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=lab.skk.moe
@@ -2364,6 +2383,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=m
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=madthumbs.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=mahjongsoul.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=main-ecnpaper-economist.content.pugpig.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=mainichi.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=maiplus.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=makemymood.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=mandiant.com
@@ -2625,7 +2645,9 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=n
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=newindianexpress.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=newmitbbs.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=news.ebc.net.tw
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=news.livedoor.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=news.mt.co.kr
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=news.ntv.co.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=news.seehua.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=news.tvbs.com.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=news.ycombinator.com
@@ -2633,8 +2655,10 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=n
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=news18.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=newsancai.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=newsblur.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=newsdig.tbs.co.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=newshub.co.nz
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=newsmax.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=newspicks.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=newstamago.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=newstapa.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=newstatesman.com
@@ -2664,6 +2688,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=n
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nic.gov
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nicoseiga.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nicovideo.jp
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nifty.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nightswatch.top
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nikke-en.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nikke-jp.com
@@ -2672,6 +2697,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=n
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nikkei.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=ninjaproxy.ninja
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nirsoft.net
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nishinippon.co.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nitter.cc
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=nitter.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=niu.moe
@@ -2748,6 +2774,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=o
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=okayfreedom.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=okcoin.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=okex.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=okinawatimes.co.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=okk.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=oklink.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=okpool.me
@@ -2914,6 +2941,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=p
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=pinterest.ph
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=pinterest.pt
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=pinterest.se
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=pinview.com.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=pixeldrain.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=pixelqi.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=pixiv.net
@@ -2983,6 +3011,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=p
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=presentation.new
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=presentationzen.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=president.ir
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=president.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=presidentlee.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=prestige-av.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=primevideo.com
@@ -3318,9 +3347,11 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=s
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=slides.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=slides.new
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=slideshare.net
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=slownews.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=slutmoonbeam.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=sm-miracle.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=smartdnsproxy.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=smartnews.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=smh.com.au
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=smn.news
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=snapseed.com
@@ -3500,6 +3531,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=t
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=taiwanjustice.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=taiwanncf.org.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=taiwannews.com.tw
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=taiwantimes.com.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=taiwantoday.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=taiwantt.org.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=talkatone.com
@@ -3514,6 +3546,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=t
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tapatalk.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=taptap.io
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tardigrade.io
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=taronews.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tarr.uspto.gov
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=taup.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=taweet.com
@@ -3555,6 +3588,9 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=t
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tg-me.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tg.dev
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tgstat.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=thaiexaminer.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=thaipbsworld.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=thaipublica.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=the-sun.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=theatlantic.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=theatrum-belli.com
@@ -3705,6 +3741,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=t
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=token.im
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tokenlon.im
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tokenplus.app
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tokyo-np.co.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tokyo-porn-tube.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tokyocn.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tomp3.cc
@@ -3844,6 +3881,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=t
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=twtkr.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=twttr.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tx.me
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=txbiz.tv-tokyo.co.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tybio.com.tw
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=tycool.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=typepad.com
@@ -4229,6 +4267,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=w
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=www.websnapr.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=www.xicons.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=www.zensur.freerk.com
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=www3.nhk.or.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=wxw.cat
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=wxw.moe
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=x-art.com
@@ -4335,6 +4374,7 @@ add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=y
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=yobit.net
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=yobt.tv
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=yogichen.org
+add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=yomiuri.co.jp
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=you-get.org
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=you.com
 add forward-to=DNS_!CN type=FWD address-list=GFW_List match-subdomain=yes name=youjizz.com
