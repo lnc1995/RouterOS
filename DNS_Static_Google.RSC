@@ -805,11 +805,16 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.id
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.il
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.in
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.it
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.jp
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.ke
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.kr
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.ma
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.me
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.ni
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.nl
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.nz
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.rs
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.th
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.tz
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.co.ug
@@ -827,6 +832,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.br
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.by
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.co
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.cy
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.do
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.ec
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.ee
@@ -840,6 +846,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.hr
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.jm
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.jo
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.kh
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.kw
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.lb
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.com.lv
@@ -872,6 +879,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.cz
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.de
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.dk
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.ec
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.ee
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.es
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.fi
@@ -880,8 +888,10 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.gr
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.gt
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.hk
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.hn
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.hr
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.hu
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.id
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.ie
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.in
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.iq
@@ -892,6 +902,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.kr
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.kz
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.la
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.li
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.lk
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.lt
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.lu
@@ -933,6 +944,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.ug
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.uy
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtube.vn
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtubebrandcast.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtubeeducation.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtubefanfest.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtubegaming.com
@@ -944,6 +956,8 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtubego.in
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtubekids.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtubemobilesupport.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtubemusic.com
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=youtubetv.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=yt.be
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=ytimg.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=zukunftswerkstatt.de

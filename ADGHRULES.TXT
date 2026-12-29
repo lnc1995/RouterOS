@@ -801,11 +801,16 @@
 [/youtube.co.id/]10.0.0.9
 [/youtube.co.il/]10.0.0.9
 [/youtube.co.in/]10.0.0.9
+[/youtube.co.it/]10.0.0.9
 [/youtube.co.jp/]10.0.0.9
 [/youtube.co.ke/]10.0.0.9
 [/youtube.co.kr/]10.0.0.9
 [/youtube.co.ma/]10.0.0.9
+[/youtube.co.me/]10.0.0.9
+[/youtube.co.ni/]10.0.0.9
+[/youtube.co.nl/]10.0.0.9
 [/youtube.co.nz/]10.0.0.9
+[/youtube.co.rs/]10.0.0.9
 [/youtube.co.th/]10.0.0.9
 [/youtube.co.tz/]10.0.0.9
 [/youtube.co.ug/]10.0.0.9
@@ -823,6 +828,7 @@
 [/youtube.com.br/]10.0.0.9
 [/youtube.com.by/]10.0.0.9
 [/youtube.com.co/]10.0.0.9
+[/youtube.com.cy/]10.0.0.9
 [/youtube.com.do/]10.0.0.9
 [/youtube.com.ec/]10.0.0.9
 [/youtube.com.ee/]10.0.0.9
@@ -836,6 +842,7 @@
 [/youtube.com.hr/]10.0.0.9
 [/youtube.com.jm/]10.0.0.9
 [/youtube.com.jo/]10.0.0.9
+[/youtube.com.kh/]10.0.0.9
 [/youtube.com.kw/]10.0.0.9
 [/youtube.com.lb/]10.0.0.9
 [/youtube.com.lv/]10.0.0.9
@@ -868,6 +875,7 @@
 [/youtube.cz/]10.0.0.9
 [/youtube.de/]10.0.0.9
 [/youtube.dk/]10.0.0.9
+[/youtube.ec/]10.0.0.9
 [/youtube.ee/]10.0.0.9
 [/youtube.es/]10.0.0.9
 [/youtube.fi/]10.0.0.9
@@ -876,8 +884,10 @@
 [/youtube.gr/]10.0.0.9
 [/youtube.gt/]10.0.0.9
 [/youtube.hk/]10.0.0.9
+[/youtube.hn/]10.0.0.9
 [/youtube.hr/]10.0.0.9
 [/youtube.hu/]10.0.0.9
+[/youtube.id/]10.0.0.9
 [/youtube.ie/]10.0.0.9
 [/youtube.in/]10.0.0.9
 [/youtube.iq/]10.0.0.9
@@ -888,6 +898,7 @@
 [/youtube.kr/]10.0.0.9
 [/youtube.kz/]10.0.0.9
 [/youtube.la/]10.0.0.9
+[/youtube.li/]10.0.0.9
 [/youtube.lk/]10.0.0.9
 [/youtube.lt/]10.0.0.9
 [/youtube.lu/]10.0.0.9
@@ -929,6 +940,7 @@
 [/youtube.ug/]10.0.0.9
 [/youtube.uy/]10.0.0.9
 [/youtube.vn/]10.0.0.9
+[/youtubebrandcast.com/]10.0.0.9
 [/youtubeeducation.com/]10.0.0.9
 [/youtubefanfest.com/]10.0.0.9
 [/youtubegaming.com/]10.0.0.9
@@ -940,6 +952,8 @@
 [/youtubego.in/]10.0.0.9
 [/youtubekids.com/]10.0.0.9
 [/youtubemobilesupport.com/]10.0.0.9
+[/youtubemusic.com/]10.0.0.9
+[/youtubetv.com/]10.0.0.9
 [/yt.be/]10.0.0.9
 [/ytimg.com/]10.0.0.9
 [/zukunftswerkstatt.de/]10.0.0.9
