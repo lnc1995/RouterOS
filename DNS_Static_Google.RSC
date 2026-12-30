@@ -302,6 +302,7 @@ add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes 
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=google-syndication.com
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=google.ad
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=google.ae
+add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=google.ai
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=google.al
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=google.am
 add forward-to=DNS_!CN type=FWD address-list=!CNDomain_List match-subdomain=yes name=google.as
