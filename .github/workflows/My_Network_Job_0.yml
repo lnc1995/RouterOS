@@ -2,7 +2,7 @@ name: My_Network_Job_0
 
 on:
   schedule:
-    - cron: "23 2 * * *"
+    - cron: "23 16 * * *"
       timezone: "Asia/Shanghai"
   workflow_dispatch:
 
