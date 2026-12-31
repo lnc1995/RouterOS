@@ -12,6 +12,7 @@
 [/admob-cn.com/]10.0.0.9
 [/admob.com/]10.0.0.9
 [/ads.youtube.com/]10.0.0.9
+[/adsbygoogle.com/]10.0.0.9
 [/adsense.com/]10.0.0.9
 [/adsensecustomsearchads.com/]10.0.0.9
 [/adsenseformobileapps.com/]10.0.0.9
@@ -525,6 +526,7 @@
 [/googlefiber.net/]10.0.0.9
 [/googlefinland.com/]10.0.0.9
 [/googleflights-cn.net/]10.0.0.9
+[/googlegroups.com/]10.0.0.9
 [/googlemail.com/]10.0.0.9
 [/googlemaps.com/]10.0.0.9
 [/googleoptimize-cn.com/]10.0.0.9
