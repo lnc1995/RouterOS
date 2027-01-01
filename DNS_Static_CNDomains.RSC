@@ -6464,6 +6464,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=5dfsd2.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=5dgbgv941b.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=5dgz.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=5dinc.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=5ding.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=5dmail.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=5dplay.net
@@ -10081,6 +10082,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=advance.ai
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=advanced-microsemi.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=advanced-pneumatics.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=advantagex.co
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=advertcn.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=adveteran.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=advich.com
@@ -10245,6 +10247,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=agelocer.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=agenge.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=agenow.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=agentos-worker.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=agentscope.io
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=agentyun.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=agentzh.org
@@ -13108,6 +13111,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=attop.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=attri.mobi
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=attribuly.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=attrifytech.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=atuoyi.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=atwbz.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=atyomi.com
@@ -15678,6 +15682,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bidianer.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bidingxing.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bidizhaobiao.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bidmatrixdsp.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bidns.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=bidtoolads.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=biduo.cc
@@ -21008,6 +21013,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=chiefpharma.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=chieftin.org
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=chietom.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=chiffonmai.cloud
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=chihao.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=chihealbio.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=chiheba.com
@@ -24807,6 +24813,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=comocloud.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=compal.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=companydns.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=compass-fit.jp
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=compassedu.hk
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=compevt.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=compgoo.com
@@ -31034,6 +31041,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=dwywood.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=dwywooden.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=dwz.lc
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=dwz0.cc
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=dwzhs.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=dwzjd.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=dx-job.com
@@ -32746,6 +32754,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=eoacme3.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=eoaluminium.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=eobuwieplonline.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=eodeliver.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=eoeandroid.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=eoemarket.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=eoemarket.net
@@ -43366,6 +43375,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=hainanruiyuan.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=hainanwangdai.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=hainanyouxi.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=hainanyuanyu.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=hainanyuyue.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=hainanzuojia.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=hainawater.com
@@ -44876,6 +44886,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=healthcareyun.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=healthcn.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=healthjd.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=healthlinkiot.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=healthr.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=healthybaike.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=healthych.com
@@ -45440,6 +45451,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=heytapimage.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=heytapmobi.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=heytapugc.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=heytapvideomode.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=heytea-co.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=heytea.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=heythings-iot.com
@@ -48382,6 +48394,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=huayun.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=huayunfl.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=huayuzj.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=huazan.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=huazhangautomation.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=huazhanggroup.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=huazhen-gs.com
@@ -58007,6 +58020,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=kanshuhai.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=kanshushi.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=kansp.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=kantai8.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=kantao.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=kantianqi.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=kantsuu.com
@@ -61039,6 +61053,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=leisu.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=leisu123.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=leisuapi.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=leisudata.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=leisurelypanda.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=leitaibio.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=leiting.com
@@ -66226,6 +66241,8 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=micro-game-client.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=micro-x.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=microad-cn.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=microad.jp
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=microad.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=microaiav.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=microbeee.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=microbell.com
@@ -66615,6 +66632,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=minipacs.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=miniprogramadmin.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=minirizhi.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=miniscloud.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=minisforum.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=minishops.co
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=miniso.com
@@ -67505,6 +67523,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=moxz.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=moyangmoyang.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=moyann.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=moyincloud.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=moyoyo.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=moypk.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=moyubuluo.com
@@ -68718,6 +68737,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nasimobi.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nasinet.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=naslab.club
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nassch.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nastcorp.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nasuiyile.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nasyeo.com
@@ -69565,6 +69585,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nightmare.press
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nihao.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nihaoafrica.org
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nihaocdn.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nihaodd.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nihaotv.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=nihaotw.com
@@ -72496,6 +72517,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=packsky.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=packtom.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=packty.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=packyapi.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=pacmantwo.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=pacs-plus.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=pactera.com
@@ -75829,6 +75851,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=qingyun.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=qingyuntrip.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=qingyunzu.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=qingyxr.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=qingzhanshi.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=qingzhicheng.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=qingzhiwenku.com
@@ -78472,6 +78495,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=roadsignads.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=roadtoempress.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=roadwaygroup.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=roai.cloud
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=roai.shop
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=roaing.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=robam.com
@@ -78833,6 +78857,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=rtjxssj.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=rtmap.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=rtmobi.cc
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=rtnsvc.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=rtprc.org
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=rtrrx.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=rtsaas.com
@@ -81566,6 +81591,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=shanglushan.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=shanglv51.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=shangnaxue.net
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=shangou.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=shangpin.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=shangpinshou.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=shangpo.com
@@ -89000,6 +89026,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tebiefuza.cloud
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tebiezhuan.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=teboncapital.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tec-do.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tec73.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tecbbs.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tecenet.com
@@ -89903,6 +89930,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tianheoil.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tianhepiano.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tianheplaza.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tianheshiye.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tianhetech.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tianhongchina.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=tianhonglaser.com
@@ -97501,6 +97529,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=wkdimg.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=wkdty.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=wkepu.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=wkfm.net
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=wkhub.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=wkimg.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=wklken.me
@@ -100082,6 +100111,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xianyang888.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xianyongyong.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xianyouhe.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xianyu.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xianyu.mobi
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xianyuange.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xianyudanji.net
@@ -100417,6 +100447,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xiaopaotec.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xiaopeiqing.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xiaopeng.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xiaopeng.link
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xiaophy.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xiaopi.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=xiaopinchuxing.com
@@ -107665,6 +107696,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yunmianqian.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yunmoseo.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yunmoxing.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yunmu.plus
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yunn-tech.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yunna.me
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yunnan.vip
@@ -108153,6 +108185,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yxtidc.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yxtk.xyz
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yxttzb.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yxtv.online
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yxtvg.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yxuankeji.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=yxun.net
@@ -112005,6 +112038,7 @@ add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes na
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zmnoa.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zmnxbc.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zmobuy.com
+add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zmoyun.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zmpal.com
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zmqdez.ru
 add forward-to=DNS_CN type=FWD address-list=CNDomain_List match-subdomain=yes name=zmqh.com
